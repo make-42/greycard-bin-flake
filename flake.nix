@@ -14,12 +14,12 @@
         lib = pkgs.lib;
 
         pname = "greycard";
-        version = "0.14.0";
+        version = "0.14.1";
 
         src = pkgs.fetchurl {
           url = "https://github.com/jessolmstead/greycard/releases/download/v${version}/greycard-${version}-linux-x86_64.AppImage";
           # From the release's SHA256SUMS (checked against the download).
-          hash = "sha256:06d7440dd02bbd920f00509dfc42bd245521fe78b888168b1b6eab946a7de3d9";
+          hash = "sha256:4eb924ff2da61e5695d15b50b5c77c41ecf4327839086b86651d65aaed961a7a";
         };
 
         # Only used to pull the desktop entry and icon out of the image.
